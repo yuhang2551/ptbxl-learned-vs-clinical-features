@@ -1,0 +1,116 @@
+[
+ {
+  "task": "all",
+  "features": "All three",
+  "fold9": {
+   "native": 0.9414,
+   "median": 0.9414
+  },
+  "fold10": {
+   "native": 0.9415,
+   "median": 0.9425
+  },
+  "native_minus_median": {
+   "diff": -0.001,
+   "ci95": [
+    -0.0024,
+    0.0006
+   ]
+  }
+ },
+ {
+  "task": "diagnostic",
+  "features": "All three",
+  "fold9": {
+   "native": 0.9506,
+   "median": 0.951
+  },
+  "fold10": {
+   "native": 0.9507,
+   "median": 0.9492
+  },
+  "native_minus_median": {
+   "diff": 0.0016,
+   "ci95": [
+    -0.0014,
+    0.0044
+   ]
+  }
+ },
+ {
+  "task": "subdiagnostic",
+  "features": "All three",
+  "fold9": {
+   "native": 0.9482,
+   "median": 0.9485
+  },
+  "fold10": {
+   "native": 0.9438,
+   "median": 0.9423
+  },
+  "native_minus_median": {
+   "diff": 0.0015,
+   "ci95": [
+    -0.0009,
+    0.0043
+   ]
+  }
+ },
+ {
+  "task": "superdiagnostic",
+  "features": "All three",
+  "fold9": {
+   "native": 0.9386,
+   "median": 0.9393
+  },
+  "fold10": {
+   "native": 0.9376,
+   "median": 0.9378
+  },
+  "native_minus_median": {
+   "diff": -0.0002,
+   "ci95": [
+    -0.0015,
+    0.001
+   ]
+  }
+ },
+ {
+  "task": "form",
+  "features": "All three",
+  "fold9": {
+   "native": 0.8751,
+   "median": 0.8773
+  },
+  "fold10": {
+   "native": 0.8889,
+   "median": 0.8865
+  },
+  "native_minus_median": {
+   "diff": 0.0024,
+   "ci95": [
+    -0.0021,
+    0.0063
+   ]
+  }
+ },
+ {
+  "task": "rhythm",
+  "features": "All three",
+  "fold9": {
+   "native": 0.9846,
+   "median": 0.9843
+  },
+  "fold10": {
+   "native": 0.9648,
+   "median": 0.9638
+  },
+  "native_minus_median": {
+   "diff": 0.0009,
+   "ci95": [
+    -0.0016,
+    0.0049
+   ]
+  }
+ }
+]

@@ -1,0 +1,19 @@
+# Data and outputs are not part of the repository (see README)
+data/
+runs/
+local/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# System files
+.DS_Store
+.env

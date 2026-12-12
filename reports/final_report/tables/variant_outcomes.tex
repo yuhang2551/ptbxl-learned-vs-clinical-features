@@ -1,0 +1,18 @@
+\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Against xresnet1d101} & \multicolumn{3}{c}{Against XGBoost} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Network & Better & Tie & Worse & Features better & Tie & Network better \\
+\midrule
+xresnet1d101 (reproduction) & -- & -- & -- & 4 & 2 & 0 \\
+5-s windows & 1 & 1 & 4 & 4 & 2 & 0 \\
+10-s windows & 0 & 1 & 5 & 5 & 1 & 0 \\
+500 Hz input & 1 & 5 & 0 & 4 & 2 & 0 \\
+500 Hz, appendix setting & 0 & 2 & 4 & 4 & 2 & 0 \\
+Transformer & 0 & 0 & 6 & 6 & 0 & 0 \\
+Features in the CNN head & 0 & 3 & 3 & 5 & 1 & 0 \\
+Late fusion with XGBoost & -- & -- & -- & 0 & 4 & 2 \\
+Best network on fold 9, per task & -- & -- & -- & 4 & 2 & 0 \\
+\bottomrule
+\end{tabular}

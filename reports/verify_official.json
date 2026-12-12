@@ -1,0 +1,53 @@
+{
+ "labels": {
+  "same_class_order": true,
+  "n_labels": 71,
+  "y_train_equal": true,
+  "y_val_equal": true,
+  "y_test_equal": true,
+  "shapes": [
+   [
+    17441,
+    71
+   ],
+   [
+    2193,
+    71
+   ],
+   [
+    2203,
+    71
+   ]
+  ]
+ },
+ "standardisation": {
+  "official_mean": -0.0007771724002828525,
+  "ours_mean": -0.0008197140836388505,
+  "official_std": 0.23895642180464072,
+  "ours_std": 0.2362199393895177
+ },
+ "evaluation": {
+  "shipped_te_results": ",macro_auc\npoint,0.9254358590055028\nmean,0.9248700603532448\nlower,0.9185230258692298\nupper,0.9314845724252189\n",
+  "n_shipped_resamples": 100,
+  "our_point": 0.9254358590055028,
+  "our_mean_on_shipped_resamples": 0.9248700603532449,
+  "our_q05_on_shipped_resamples": 0.9185230258692298,
+  "our_q95_on_shipped_resamples": 0.9314845724252191,
+  "fresh_1000_interval_90": [
+   0.9180886950502065,
+   0.9328877910345489
+  ],
+  "fresh_1000_interval_95": [
+   0.9172415294560547,
+   0.9340458746938072
+  ]
+ },
+ "model": {
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "n_params": 1880775,
+  "macro_auc_of_official_weights_in_our_code": 0.9254381044738897,
+  "max_abs_diff_to_official_predictions": 0.0009299516677856445,
+  "mean_abs_diff_to_official_predictions": 3.736455937541905e-06
+ }
+}

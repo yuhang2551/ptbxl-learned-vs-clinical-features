@@ -1,0 +1,16 @@
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrccccc}
+\toprule
+ & & XGBoost & \multicolumn{2}{c}{xresnet1d101} & \multicolumn{2}{c}{inception1d} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Task & Test records & all three sets & AUC & Minus XGBoost [95\% CI] & AUC & Minus XGBoost [95\% CI] \\
+\midrule
+All statements & 2,198 & 0.942 & 0.926 & $-0.015$ [$-0.024$, $-0.006$] & 0.926 & $-0.015$ [$-0.024$, $-0.006$] \\
+Diagnostic & 2,159 & 0.951 & 0.933 & $-0.018$ [$-0.027$, $-0.008$] & 0.931 & $-0.020$ [$-0.030$, $-0.010$] \\
+Subdiagnostic & 2,159 & 0.944 & 0.929 & $-0.015$ [$-0.026$, $-0.006$] & 0.929 & $-0.015$ [$-0.024$, $-0.008$] \\
+Superdiagnostic & 2,159 & 0.938 & 0.931 & $-0.007$ [$-0.011$, $-0.003$] & 0.920 & $-0.017$ [$-0.021$, $-0.013$] \\
+Form & 881 & 0.889 & 0.898 & $+0.009$ [$-0.008$, $+0.030$] & 0.885 & $-0.004$ [$-0.032$, $+0.030$] \\
+Rhythm & 2,098 & 0.965 & 0.958 & $-0.007$ [$-0.016$, $+0.003$] & 0.955 & $-0.010$ [$-0.021$, $+0.003$] \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,26 @@
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrcccc}
+\toprule
+ & & & \multicolumn{2}{c}{Macro-AUC} & \multicolumn{2}{c}{Gap to reference group [95\% CI]} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Variable & Group & Records & CNN & XGBoost & CNN & XGBoost \\
+\midrule
+Sex & male & 1,111 & 0.940 & 0.946 & reference & reference \\
+ & female & 1,048 & 0.920 & 0.929 & $-0.020$ [$-0.033$, $-0.006$] & $-0.017$ [$-0.029$, $-0.004$] \\
+\addlinespace
+Age & under 40 & 284 & 0.932 & 0.952 & $+0.010$ [$-0.018$, $+0.036$] & $+0.025$ [$+0.002$, $+0.047$] \\
+ & 40--59 & 640 & 0.922 & 0.926 & reference & reference \\
+ & 60--74 & 706 & 0.928 & 0.932 & $+0.005$ [$-0.014$, $+0.025$] & $+0.006$ [$-0.012$, $+0.026$] \\
+ & 75 and over & 514 & 0.903 & 0.918 & $-0.019$ [$-0.039$, $+0.004$] & $-0.008$ [$-0.028$, $+0.013$] \\
+\addlinespace
+Static noise & flagged & 307 & 0.917 & 0.925 & $-0.016$ [$-0.041$, $+0.008$] & $-0.015$ [$-0.036$, $+0.006$] \\
+ & not flagged & 1,852 & 0.933 & 0.940 & reference & reference \\
+\addlinespace
+Baseline drift & flagged & 231 & 0.930 & 0.934 & $-0.002$ [$-0.024$, $+0.019$] & $-0.004$ [$-0.029$, $+0.016$] \\
+ & not flagged & 1,928 & 0.931 & 0.938 & reference & reference \\
+\addlinespace
+Any noise flag & flagged & 513 & 0.922 & 0.927 & $-0.012$ [$-0.031$, $+0.005$] & $-0.013$ [$-0.030$, $+0.003$] \\
+ & not flagged & 1,646 & 0.934 & 0.941 & reference & reference \\
+\bottomrule
+\end{tabular}

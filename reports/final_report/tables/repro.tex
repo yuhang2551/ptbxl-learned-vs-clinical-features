@@ -1,0 +1,16 @@
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrcccccc}
+\toprule
+ & & & \multicolumn{2}{c}{xresnet1d101} & \multicolumn{2}{c}{inception1d} & \multicolumn{2}{c}{Wavelet + NN} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Task & Labels & Test records & Paper & Ours & Paper & Ours & Paper & Ours \\
+\midrule
+All statements & 71 & 2,203 & 0.925\,$\pm$\,0.007 & 0.926 & 0.925\,$\pm$\,0.008 & 0.926 & 0.849\,$\pm$\,0.013 & 0.830$^{\dagger}$ \\
+Diagnostic & 44 & 2,163 & 0.937\,$\pm$\,0.008 & 0.933 & 0.931\,$\pm$\,0.009 & 0.931 & 0.855\,$\pm$\,0.015 & 0.844 \\
+Subdiagnostic & 23 & 2,163 & 0.929\,$\pm$\,0.014 & 0.929 & 0.930\,$\pm$\,0.010 & 0.929 & 0.859\,$\pm$\,0.016 & 0.858 \\
+Superdiagnostic & 5 & 2,163 & 0.928\,$\pm$\,0.005 & 0.931 & 0.921\,$\pm$\,0.006 & 0.920 & 0.874\,$\pm$\,0.007 & 0.871 \\
+Form & 19 & 882 & 0.896\,$\pm$\,0.012 & 0.898 & 0.899\,$\pm$\,0.022 & 0.885 & 0.757\,$\pm$\,0.029 & 0.755 \\
+Rhythm & 12 & 2,103 & 0.957\,$\pm$\,0.019 & 0.958 & 0.953\,$\pm$\,0.013 & 0.955 & 0.890\,$\pm$\,0.024 & 0.898 \\
+\bottomrule
+\end{tabular}

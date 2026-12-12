@@ -1,0 +1,748 @@
+{
+ "rows": [
+  {
+   "task": "all",
+   "category": "all statements",
+   "n_test": 2198,
+   "n_labels": 71,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9415
+   },
+   "chosen": {
+    "model": "xresnet1d101",
+    "hz": 500,
+    "fold9": {
+     "xresnet1d101 100": 0.9288,
+     "xresnet1d101 500": 0.9334,
+     "inception1d 100": 0.9267,
+     "inception1d 500": 0.9251
+    },
+    "auc": 0.9306,
+    "vs_features": {
+     "diff": -0.011,
+     "ci95": [
+      -0.0212,
+      -0.0015
+     ]
+    }
+   },
+   "xresnet1d101": {
+    "auc_100": 0.926,
+    "auc_500": 0.9306,
+    "500_minus_100": {
+     "diff": 0.0045,
+     "ci95": [
+      0.0009,
+      0.0084
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0155,
+     "ci95": [
+      -0.0241,
+      -0.0059
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.011,
+     "ci95": [
+      -0.0212,
+      -0.0015
+     ]
+    }
+   },
+   "inception1d": {
+    "auc_100": 0.926,
+    "auc_500": 0.9151,
+    "500_minus_100": {
+     "diff": -0.0109,
+     "ci95": [
+      -0.0174,
+      -0.0046
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0155,
+     "ci95": [
+      -0.0239,
+      -0.0058
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0264,
+     "ci95": [
+      -0.0384,
+      -0.0145
+     ]
+    }
+   }
+  },
+  {
+   "task": "all",
+   "category": "diagnostic statements",
+   "n_test": 2198,
+   "n_labels": 44,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9491
+   },
+   "chosen": {
+    "model": "xresnet1d101",
+    "hz": 500,
+    "fold9": {
+     "xresnet1d101 100": 0.9288,
+     "xresnet1d101 500": 0.9334,
+     "inception1d 100": 0.9267,
+     "inception1d 500": 0.9251
+    },
+    "auc": 0.9396,
+    "vs_features": {
+     "diff": -0.0095,
+     "ci95": [
+      -0.0182,
+      -0.0018
+     ]
+    }
+   },
+   "xresnet1d101": {
+    "auc_100": 0.9352,
+    "auc_500": 0.9396,
+    "500_minus_100": {
+     "diff": 0.0044,
+     "ci95": [
+      0.0013,
+      0.0077
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0139,
+     "ci95": [
+      -0.0226,
+      -0.0052
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0095,
+     "ci95": [
+      -0.0182,
+      -0.0018
+     ]
+    }
+   },
+   "inception1d": {
+    "auc_100": 0.9359,
+    "auc_500": 0.9307,
+    "500_minus_100": {
+     "diff": -0.0052,
+     "ci95": [
+      -0.0099,
+      -0.0004
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0132,
+     "ci95": [
+      -0.0215,
+      -0.0043
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0184,
+     "ci95": [
+      -0.0281,
+      -0.0086
+     ]
+    }
+   }
+  },
+  {
+   "task": "all",
+   "category": "form statements",
+   "n_test": 2198,
+   "n_labels": 19,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9063
+   },
+   "chosen": {
+    "model": "xresnet1d101",
+    "hz": 500,
+    "fold9": {
+     "xresnet1d101 100": 0.9288,
+     "xresnet1d101 500": 0.9334,
+     "inception1d 100": 0.9267,
+     "inception1d 500": 0.9251
+    },
+    "auc": 0.8912,
+    "vs_features": {
+     "diff": -0.0151,
+     "ci95": [
+      -0.0469,
+      0.0144
+     ]
+    }
+   },
+   "xresnet1d101": {
+    "auc_100": 0.8797,
+    "auc_500": 0.8912,
+    "500_minus_100": {
+     "diff": 0.0115,
+     "ci95": [
+      -0.0009,
+      0.0232
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0266,
+     "ci95": [
+      -0.0517,
+      0.0039
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0151,
+     "ci95": [
+      -0.0469,
+      0.0144
+     ]
+    }
+   },
+   "inception1d": {
+    "auc_100": 0.8871,
+    "auc_500": 0.875,
+    "500_minus_100": {
+     "diff": -0.0121,
+     "ci95": [
+      -0.0271,
+      0.0033
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0193,
+     "ci95": [
+      -0.0427,
+      0.0106
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0313,
+     "ci95": [
+      -0.0597,
+      0.0042
+     ]
+    }
+   }
+  },
+  {
+   "task": "all",
+   "category": "rhythm statements",
+   "n_test": 2198,
+   "n_labels": 12,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9605
+   },
+   "chosen": {
+    "model": "xresnet1d101",
+    "hz": 500,
+    "fold9": {
+     "xresnet1d101 100": 0.9288,
+     "xresnet1d101 500": 0.9334,
+     "inception1d 100": 0.9267,
+     "inception1d 500": 0.9251
+    },
+    "auc": 0.9538,
+    "vs_features": {
+     "diff": -0.0067,
+     "ci95": [
+      -0.0178,
+      0.0055
+     ]
+    }
+   },
+   "xresnet1d101": {
+    "auc_100": 0.9568,
+    "auc_500": 0.9538,
+    "500_minus_100": {
+     "diff": -0.003,
+     "ci95": [
+      -0.0071,
+      0.0009
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0037,
+     "ci95": [
+      -0.0152,
+      0.0089
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0067,
+     "ci95": [
+      -0.0178,
+      0.0055
+     ]
+    }
+   },
+   "inception1d": {
+    "auc_100": 0.9436,
+    "auc_500": 0.9161,
+    "500_minus_100": {
+     "diff": -0.0276,
+     "ci95": [
+      -0.0478,
+      -0.0073
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0168,
+     "ci95": [
+      -0.0299,
+      -0.0029
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0444,
+     "ci95": [
+      -0.0752,
+      -0.0147
+     ]
+    }
+   }
+  },
+  {
+   "task": "diagnostic",
+   "category": "all labels",
+   "n_test": 2159,
+   "n_labels": 44,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9507
+   },
+   "chosen": {
+    "model": "xresnet1d101",
+    "hz": 500,
+    "fold9": {
+     "xresnet1d101 100": 0.9328,
+     "xresnet1d101 500": 0.9409,
+     "inception1d 100": 0.9351,
+     "inception1d 500": 0.9391
+    },
+    "auc": 0.935,
+    "vs_features": {
+     "diff": -0.0157,
+     "ci95": [
+      -0.0255,
+      -0.007
+     ]
+    }
+   },
+   "xresnet1d101": {
+    "auc_100": 0.9331,
+    "auc_500": 0.935,
+    "500_minus_100": {
+     "diff": 0.0019,
+     "ci95": [
+      -0.0018,
+      0.0056
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0176,
+     "ci95": [
+      -0.0274,
+      -0.0081
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0157,
+     "ci95": [
+      -0.0255,
+      -0.007
+     ]
+    }
+   },
+   "inception1d": {
+    "auc_100": 0.931,
+    "auc_500": 0.9285,
+    "500_minus_100": {
+     "diff": -0.0024,
+     "ci95": [
+      -0.0074,
+      0.0026
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0197,
+     "ci95": [
+      -0.0297,
+      -0.01
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0222,
+     "ci95": [
+      -0.0339,
+      -0.0117
+     ]
+    }
+   }
+  },
+  {
+   "task": "subdiagnostic",
+   "category": "all labels",
+   "n_test": 2159,
+   "n_labels": 23,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9438
+   },
+   "chosen": {
+    "model": "inception1d",
+    "hz": 500,
+    "fold9": {
+     "xresnet1d101 100": 0.912,
+     "xresnet1d101 500": 0.9245,
+     "inception1d 100": 0.9253,
+     "inception1d 500": 0.9272
+    },
+    "auc": 0.929,
+    "vs_features": {
+     "diff": -0.0148,
+     "ci95": [
+      -0.0264,
+      -0.0043
+     ]
+    }
+   },
+   "xresnet1d101": {
+    "auc_100": 0.929,
+    "auc_500": 0.9308,
+    "500_minus_100": {
+     "diff": 0.0017,
+     "ci95": [
+      -0.0025,
+      0.0057
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0148,
+     "ci95": [
+      -0.0262,
+      -0.0057
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0131,
+     "ci95": [
+      -0.0257,
+      -0.0034
+     ]
+    }
+   },
+   "inception1d": {
+    "auc_100": 0.9288,
+    "auc_500": 0.929,
+    "500_minus_100": {
+     "diff": 0.0003,
+     "ci95": [
+      -0.0056,
+      0.0065
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.015,
+     "ci95": [
+      -0.0239,
+      -0.0079
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0148,
+     "ci95": [
+      -0.0264,
+      -0.0043
+     ]
+    }
+   }
+  },
+  {
+   "task": "superdiagnostic",
+   "category": "superdiagnostic classes",
+   "n_test": 2159,
+   "n_labels": 5,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9376
+   },
+   "chosen": {
+    "model": "xresnet1d101",
+    "hz": 100,
+    "fold9": {
+     "xresnet1d101 100": 0.9316,
+     "xresnet1d101 500": 0.9307,
+     "inception1d 100": 0.922,
+     "inception1d 500": 0.9305
+    },
+    "auc": 0.9306,
+    "vs_features": {
+     "diff": -0.007,
+     "ci95": [
+      -0.0106,
+      -0.0033
+     ]
+    }
+   },
+   "xresnet1d101": {
+    "auc_100": 0.9306,
+    "auc_500": 0.9307,
+    "500_minus_100": {
+     "diff": 0.0001,
+     "ci95": [
+      -0.0027,
+      0.0026
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.007,
+     "ci95": [
+      -0.0106,
+      -0.0033
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0069,
+     "ci95": [
+      -0.0106,
+      -0.0033
+     ]
+    }
+   },
+   "inception1d": {
+    "auc_100": 0.9203,
+    "auc_500": 0.9276,
+    "500_minus_100": {
+     "diff": 0.0073,
+     "ci95": [
+      0.0042,
+      0.0105
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0173,
+     "ci95": [
+      -0.0215,
+      -0.0131
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.01,
+     "ci95": [
+      -0.0138,
+      -0.0065
+     ]
+    }
+   }
+  },
+  {
+   "task": "form",
+   "category": "all labels",
+   "n_test": 881,
+   "n_labels": 19,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.8889
+   },
+   "chosen": {
+    "model": "inception1d",
+    "hz": 100,
+    "fold9": {
+     "xresnet1d101 100": 0.8664,
+     "xresnet1d101 500": 0.8586,
+     "inception1d 100": 0.8738,
+     "inception1d 500": 0.8511
+    },
+    "auc": 0.8855,
+    "vs_features": {
+     "diff": -0.0035,
+     "ci95": [
+      -0.032,
+      0.0303
+     ]
+    }
+   },
+   "xresnet1d101": {
+    "auc_100": 0.8977,
+    "auc_500": 0.89,
+    "500_minus_100": {
+     "diff": -0.0077,
+     "ci95": [
+      -0.0175,
+      0.0013
+     ]
+    },
+    "100_vs_features": {
+     "diff": 0.0087,
+     "ci95": [
+      -0.0077,
+      0.0305
+     ]
+    },
+    "500_vs_features": {
+     "diff": 0.0011,
+     "ci95": [
+      -0.0207,
+      0.0277
+     ]
+    }
+   },
+   "inception1d": {
+    "auc_100": 0.8855,
+    "auc_500": 0.8501,
+    "500_minus_100": {
+     "diff": -0.0354,
+     "ci95": [
+      -0.0448,
+      -0.0277
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0035,
+     "ci95": [
+      -0.032,
+      0.0303
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0388,
+     "ci95": [
+      -0.0678,
+      -0.0042
+     ]
+    }
+   }
+  },
+  {
+   "task": "rhythm",
+   "category": "all labels",
+   "n_test": 2098,
+   "n_labels": 12,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9648
+   },
+   "chosen": {
+    "model": "xresnet1d101",
+    "hz": 100,
+    "fold9": {
+     "xresnet1d101 100": 0.9792,
+     "xresnet1d101 500": 0.9786,
+     "inception1d 100": 0.9709,
+     "inception1d 500": 0.9595
+    },
+    "auc": 0.9582,
+    "vs_features": {
+     "diff": -0.0066,
+     "ci95": [
+      -0.0161,
+      0.0032
+     ]
+    }
+   },
+   "xresnet1d101": {
+    "auc_100": 0.9582,
+    "auc_500": 0.9602,
+    "500_minus_100": {
+     "diff": 0.002,
+     "ci95": [
+      -0.0048,
+      0.0102
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0066,
+     "ci95": [
+      -0.0161,
+      0.0032
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0046,
+     "ci95": [
+      -0.0129,
+      0.0042
+     ]
+    }
+   },
+   "inception1d": {
+    "auc_100": 0.9547,
+    "auc_500": 0.9453,
+    "500_minus_100": {
+     "diff": -0.0094,
+     "ci95": [
+      -0.0199,
+      0.0024
+     ]
+    },
+    "100_vs_features": {
+     "diff": -0.0101,
+     "ci95": [
+      -0.0207,
+      0.0028
+     ]
+    },
+    "500_vs_features": {
+     "diff": -0.0195,
+     "ci95": [
+      -0.0348,
+      -0.0003
+     ]
+    }
+   }
+  }
+ ],
+ "outcomes": {
+  "xresnet1d101, 100 Hz": {
+   "features": 4,
+   "tie": 2,
+   "CNN": 0
+  },
+  "xresnet1d101, 500 Hz": {
+   "features": 4,
+   "tie": 2,
+   "CNN": 0
+  },
+  "inception1d, 100 Hz": {
+   "features": 4,
+   "tie": 2,
+   "CNN": 0
+  },
+  "inception1d, 500 Hz": {
+   "features": 6,
+   "tie": 0,
+   "CNN": 0
+  },
+  "picked on fold 9": {
+   "features": 4,
+   "tie": 2,
+   "CNN": 0
+  }
+ },
+ "minutes": {
+  "xresnet1d101 at 100 Hz": 6.9,
+  "xresnet1d101 at 500 Hz": 7.4,
+  "inception1d at 100 Hz": 2.8,
+  "inception1d at 500 Hz": 16.0
+ }
+}

@@ -1,0 +1,128 @@
+[
+ {
+  "dataset": "unig",
+  "task": "all",
+  "table2": 0.875,
+  "fold10": 0.8396634306711527,
+  "fold9": 0.8532269438073316
+ },
+ {
+  "dataset": "unig",
+  "task": "diagnostic",
+  "table2": 0.907,
+  "fold10": 0.848098632412733,
+  "fold9": 0.8677268121234888
+ },
+ {
+  "dataset": "unig",
+  "task": "subdiagnostic",
+  "table2": 0.886,
+  "fold10": 0.8809894299140947,
+  "fold9": 0.8841949005230801
+ },
+ {
+  "dataset": "unig",
+  "task": "superdiagnostic",
+  "table2": 0.921,
+  "fold10": 0.9199375331191781,
+  "fold9": 0.9218633437761843
+ },
+ {
+  "dataset": "unig",
+  "task": "form",
+  "table2": 0.803,
+  "fold10": 0.7732021967389022,
+  "fold9": 0.7712022634993785
+ },
+ {
+  "dataset": "unig",
+  "task": "rhythm",
+  "table2": 0.945,
+  "fold10": 0.9217860247928961,
+  "fold9": 0.9399975922116713
+ },
+ {
+  "dataset": "12sl",
+  "task": "all",
+  "table2": 0.856,
+  "fold10": 0.8407394511573456,
+  "fold9": 0.846811698157283
+ },
+ {
+  "dataset": "12sl",
+  "task": "diagnostic",
+  "table2": 0.906,
+  "fold10": 0.8525525626445856,
+  "fold9": 0.8732488045118956
+ },
+ {
+  "dataset": "12sl",
+  "task": "subdiagnostic",
+  "table2": 0.878,
+  "fold10": 0.8943207291543961,
+  "fold9": 0.8818103254749782
+ },
+ {
+  "dataset": "12sl",
+  "task": "superdiagnostic",
+  "table2": 0.924,
+  "fold10": 0.9215973453575043,
+  "fold9": 0.9266608135540665
+ },
+ {
+  "dataset": "12sl",
+  "task": "form",
+  "table2": 0.794,
+  "fold10": 0.797530311647309,
+  "fold9": 0.7771171457194481
+ },
+ {
+  "dataset": "12sl",
+  "task": "rhythm",
+  "table2": 0.87,
+  "fold10": 0.8196979707048125,
+  "fold9": 0.859691891293993
+ },
+ {
+  "dataset": "ecgdeli",
+  "task": "all",
+  "table2": 0.864,
+  "fold10": 0.8081774977673555,
+  "fold9": 0.8388572595002425
+ },
+ {
+  "dataset": "ecgdeli",
+  "task": "diagnostic",
+  "table2": 0.891,
+  "fold10": 0.8363460792405782,
+  "fold9": 0.8398046542951079
+ },
+ {
+  "dataset": "ecgdeli",
+  "task": "subdiagnostic",
+  "table2": 0.883,
+  "fold10": 0.8555998016480244,
+  "fold9": 0.8501440352848499
+ },
+ {
+  "dataset": "ecgdeli",
+  "task": "superdiagnostic",
+  "table2": 0.899,
+  "fold10": 0.8862514016300205,
+  "fold9": 0.8984954945038469
+ },
+ {
+  "dataset": "ecgdeli",
+  "task": "form",
+  "table2": 0.776,
+  "fold10": 0.783354991075673,
+  "fold9": 0.7834422494594303
+ },
+ {
+  "dataset": "ecgdeli",
+  "task": "rhythm",
+  "table2": 0.964,
+  "fold10": 0.89907264223126,
+  "fold9": 0.9437675024450537
+ }
+]

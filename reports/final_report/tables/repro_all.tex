@@ -1,0 +1,26 @@
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccccc}
+\toprule
+Model & Result & All & Diagnostic & Subdiag. & Superdiag. & Form & Rhythm \\
+ & & (71) & (44) & (23) & (5) & (19) & (12) \\
+\midrule
+xresnet1d101 & Paper & 0.925$\pm$0.007 & 0.937$\pm$0.008 & 0.929$\pm$0.014 & 0.928$\pm$0.005 & 0.896$\pm$0.012 & 0.957$\pm$0.019 \\
+ & Ours & 0.926 & 0.933 & 0.929 & 0.931 & 0.898 & 0.958 \\
+\addlinespace
+inception1d & Paper & 0.925$\pm$0.008 & 0.931$\pm$0.009 & 0.930$\pm$0.010 & 0.921$\pm$0.006 & 0.899$\pm$0.022 & 0.953$\pm$0.013 \\
+ & Ours & 0.926 & 0.931 & 0.929 & 0.920 & 0.885 & 0.955 \\
+\addlinespace
+Wavelet + NN & Paper & 0.849$\pm$0.013 & 0.855$\pm$0.015 & 0.859$\pm$0.016 & 0.874$\pm$0.007 & 0.757$\pm$0.029 & 0.890$\pm$0.024 \\
+ & Ours & 0.830$^{\dagger}$ & 0.844 & 0.858 & 0.871 & 0.755 & 0.898 \\
+\midrule
+RF, Uni-G & Paper & 0.875 & 0.907 & 0.886 & 0.921 & 0.803 & 0.945 \\
+ & Ours & 0.836$^{\dagger}$ & 0.856$^{\dagger}$ & 0.888 & 0.918 & 0.787$^{\dagger}$ & 0.919$^{\dagger}$ \\
+\addlinespace
+RF, 12SL & Paper & 0.856 & 0.906 & 0.878 & 0.924 & 0.794 & 0.870 \\
+ & Ours & 0.829$^{\dagger}$ & 0.855$^{\dagger}$ & 0.893$^{\dagger}$ & 0.921 & 0.791 & 0.829$^{\dagger}$ \\
+\addlinespace
+RF, ECGDeli & Paper & 0.864 & 0.891 & 0.883 & 0.899 & 0.776 & 0.964 \\
+ & Ours & 0.807$^{\dagger}$ & 0.824$^{\dagger}$ & 0.864$^{\dagger}$ & 0.886$^{\dagger}$ & 0.774 & 0.916$^{\dagger}$ \\
+\bottomrule
+\end{tabular}

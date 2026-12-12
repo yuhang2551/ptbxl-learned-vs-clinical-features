@@ -1,0 +1,18 @@
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+\toprule
+Proposal & What ran & Effect \\
+\midrule
+Median imputation for every feature model & XGBoost keeps gaps as a value of its own, since a feature that could not be measured can carry information & Checked on each task's best cell: at most 0.0024 on fold 10, every interval contains zero \\
+Logistic regression with medians & Also clipped at training quantiles, with missing-value columns & Baseline only \\
+Learning curves for CNN and boosted trees & Logistic regression added, plus a best-on-fold-9 comparison & A simple model may hold up better on few records, and at the smallest sizes it did \\
+Training length tuned at every size & Chosen on repeat 0, reused for repeats 1 and 2 & Saves 112 runs \\
+Longest length 6,800 updates & 13,600 updates tried where 6,800 won (all statements at 1\%, 2\%, 100\%) & 6,800 stayed best on fold 9 each time, so the grid does not cap the CNN \\
+v1.0.3 check on final models & Predictions rescored with v1.0.3 labels, no retraining & At most 0.0001 on fold 10; 1 record changes label in the kept set \\
+CNNs on 100 Hz input & Both CNNs also at 500 Hz in the official code's setting, and xresnet1d101 in the paper's appendix setting & Added because two feature sets come from 500 Hz signals; neither setting removes the feature lead \\
+Random 2.5-s crops and 2.5-s test windows & xresnet1d101 also with 5-s and 10-s windows & Added because the features summarise the whole 10-s record \\
+Single networks only & Also equal-weight pairs: a 2.5-s with a 5-s network, against two seeds of either window and two XGBoost seeds & Added after the window results; it trades diagnostic for sinus labels and leaves the task outcomes unchanged \\
+Optional fusion: features fed into the CNN head & As planned, on the records with features, plus late fusion as a simpler combination & Late fusion beats the fused network on all six tasks \\
+Optional Transformer with the same recipe and windows & Same windows and recipe, except a peak learning rate of 0.003 picked on fold 9 from four values & With the CNNs' 0.01 it scored 0.014 lower on fold 9 \\
+\bottomrule
+\end{tabularx}

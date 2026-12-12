@@ -1,0 +1,146 @@
+[
+ {
+  "task": "all",
+  "model": "xresnet1d101",
+  "records": 2198,
+  "records_with_changed_labels": 1,
+  "v1.0.1 labels": 0.926,
+  "v1.0.3 labels": 0.926
+ },
+ {
+  "task": "all",
+  "model": "inception1d",
+  "records": 2198,
+  "records_with_changed_labels": 1,
+  "v1.0.1 labels": 0.926,
+  "v1.0.3 labels": 0.9259
+ },
+ {
+  "task": "all",
+  "model": "xgb on All three",
+  "records": 2198,
+  "records_with_changed_labels": 1,
+  "v1.0.1 labels": 0.9415,
+  "v1.0.3 labels": 0.9415
+ },
+ {
+  "task": "diagnostic",
+  "model": "xresnet1d101",
+  "records": 2158,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9331,
+  "v1.0.3 labels": 0.9331
+ },
+ {
+  "task": "diagnostic",
+  "model": "inception1d",
+  "records": 2158,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.931,
+  "v1.0.3 labels": 0.931
+ },
+ {
+  "task": "diagnostic",
+  "model": "xgb on All three",
+  "records": 2158,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9507,
+  "v1.0.3 labels": 0.9507
+ },
+ {
+  "task": "subdiagnostic",
+  "model": "xresnet1d101",
+  "records": 2158,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.929,
+  "v1.0.3 labels": 0.929
+ },
+ {
+  "task": "subdiagnostic",
+  "model": "inception1d",
+  "records": 2158,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9288,
+  "v1.0.3 labels": 0.9288
+ },
+ {
+  "task": "subdiagnostic",
+  "model": "xgb on All three",
+  "records": 2158,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9438,
+  "v1.0.3 labels": 0.9438
+ },
+ {
+  "task": "superdiagnostic",
+  "model": "xresnet1d101",
+  "records": 2158,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9305,
+  "v1.0.3 labels": 0.9305
+ },
+ {
+  "task": "superdiagnostic",
+  "model": "inception1d",
+  "records": 2158,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9202,
+  "v1.0.3 labels": 0.9202
+ },
+ {
+  "task": "superdiagnostic",
+  "model": "xgb on All three",
+  "records": 2158,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9376,
+  "v1.0.3 labels": 0.9376
+ },
+ {
+  "task": "form",
+  "model": "xresnet1d101",
+  "records": 880,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.8977,
+  "v1.0.3 labels": 0.8977
+ },
+ {
+  "task": "form",
+  "model": "inception1d",
+  "records": 880,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.8855,
+  "v1.0.3 labels": 0.8855
+ },
+ {
+  "task": "form",
+  "model": "xgb on All three",
+  "records": 880,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.8889,
+  "v1.0.3 labels": 0.8889
+ },
+ {
+  "task": "rhythm",
+  "model": "xresnet1d101",
+  "records": 2098,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9582,
+  "v1.0.3 labels": 0.9582
+ },
+ {
+  "task": "rhythm",
+  "model": "inception1d",
+  "records": 2098,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9547,
+  "v1.0.3 labels": 0.9547
+ },
+ {
+  "task": "rhythm",
+  "model": "xgb on All three",
+  "records": 2098,
+  "records_with_changed_labels": 0,
+  "v1.0.1 labels": 0.9648,
+  "v1.0.3 labels": 0.9648
+ }
+]

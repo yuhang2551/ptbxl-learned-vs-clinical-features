@@ -1,0 +1,1770 @@
+{
+ "rows": [
+  {
+   "task": "all",
+   "category": "all statements",
+   "n_test": 2198,
+   "n_labels": 71,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9415
+   },
+   "auc": {
+    "xresnet1d101": 0.926,
+    "5-s windows": 0.9243,
+    "10-s windows": 0.9158,
+    "500 Hz": 0.9306,
+    "500 Hz, paper setting": 0.9206,
+    "inception1d": 0.926,
+    "inception1d 500 Hz": 0.9151,
+    "Transformer": 0.8805,
+    "Fusion": 0.9296,
+    "Late fusion": 0.9457
+   },
+   "minus_base": {
+    "5-s windows": {
+     "diff": -0.0017,
+     "ci95": [
+      -0.0061,
+      0.0024
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0102,
+     "ci95": [
+      -0.0154,
+      -0.0049
+     ]
+    },
+    "500 Hz": {
+     "diff": 0.0045,
+     "ci95": [
+      0.0009,
+      0.0084
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0055,
+     "ci95": [
+      -0.0099,
+      -0.0004
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0001,
+     "ci95": [
+      -0.0033,
+      0.003
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0109,
+     "ci95": [
+      -0.0176,
+      -0.0049
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0455,
+     "ci95": [
+      -0.0534,
+      -0.0373
+     ]
+    },
+    "Fusion": {
+     "diff": 0.0036,
+     "ci95": [
+      -0.004,
+      0.0111
+     ]
+    }
+   },
+   "minus_features": {
+    "xresnet1d101": {
+     "diff": -0.0155,
+     "ci95": [
+      -0.0241,
+      -0.0059
+     ]
+    },
+    "5-s windows": {
+     "diff": -0.0172,
+     "ci95": [
+      -0.0271,
+      -0.0063
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0257,
+     "ci95": [
+      -0.0335,
+      -0.0171
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.011,
+     "ci95": [
+      -0.0212,
+      -0.0015
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0209,
+     "ci95": [
+      -0.0295,
+      -0.0109
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0155,
+     "ci95": [
+      -0.0239,
+      -0.0058
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0264,
+     "ci95": [
+      -0.0384,
+      -0.0145
+     ]
+    },
+    "Transformer": {
+     "diff": -0.061,
+     "ci95": [
+      -0.0743,
+      -0.0477
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0119,
+     "ci95": [
+      -0.0224,
+      -0.0007
+     ]
+    },
+    "Late fusion": {
+     "diff": 0.0042,
+     "ci95": [
+      -0.0011,
+      0.0109
+     ]
+    }
+   },
+   "fusion_minus_late": {
+    "diff": -0.0161,
+    "ci95": [
+     -0.024,
+     -0.0086
+    ]
+   },
+   "late_fusion_weight": 0.1,
+   "chosen": {
+    "name": "500 Hz",
+    "fold9": {
+     "xresnet1d101": 0.9288,
+     "5-s windows": 0.9258,
+     "10-s windows": 0.9165,
+     "500 Hz": 0.9334,
+     "500 Hz, paper setting": 0.9219,
+     "inception1d": 0.9267,
+     "inception1d 500 Hz": 0.9251,
+     "Transformer": 0.8833
+    },
+    "auc": 0.9306,
+    "minus_features": {
+     "diff": -0.011,
+     "ci95": [
+      -0.0212,
+      -0.0015
+     ]
+    }
+   }
+  },
+  {
+   "task": "all",
+   "category": "diagnostic statements",
+   "n_test": 2198,
+   "n_labels": 44,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9491
+   },
+   "auc": {
+    "xresnet1d101": 0.9352,
+    "5-s windows": 0.9312,
+    "10-s windows": 0.9255,
+    "500 Hz": 0.9396,
+    "500 Hz, paper setting": 0.9253,
+    "inception1d": 0.9359,
+    "inception1d 500 Hz": 0.9307,
+    "Transformer": 0.8983,
+    "Fusion": 0.9356,
+    "Late fusion": 0.9519
+   },
+   "minus_base": {
+    "5-s windows": {
+     "diff": -0.004,
+     "ci95": [
+      -0.0084,
+      0.0003
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0098,
+     "ci95": [
+      -0.015,
+      -0.0046
+     ]
+    },
+    "500 Hz": {
+     "diff": 0.0044,
+     "ci95": [
+      0.0013,
+      0.0077
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0099,
+     "ci95": [
+      -0.0142,
+      -0.0054
+     ]
+    },
+    "inception1d": {
+     "diff": 0.0007,
+     "ci95": [
+      -0.0029,
+      0.0042
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0045,
+     "ci95": [
+      -0.0094,
+      0.0009
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0369,
+     "ci95": [
+      -0.0439,
+      -0.0304
+     ]
+    },
+    "Fusion": {
+     "diff": 0.0004,
+     "ci95": [
+      -0.0087,
+      0.009
+     ]
+    }
+   },
+   "minus_features": {
+    "xresnet1d101": {
+     "diff": -0.0139,
+     "ci95": [
+      -0.0226,
+      -0.0052
+     ]
+    },
+    "5-s windows": {
+     "diff": -0.0179,
+     "ci95": [
+      -0.0278,
+      -0.0071
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0237,
+     "ci95": [
+      -0.034,
+      -0.0135
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.0095,
+     "ci95": [
+      -0.0182,
+      -0.0018
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0238,
+     "ci95": [
+      -0.033,
+      -0.0142
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0132,
+     "ci95": [
+      -0.0215,
+      -0.0043
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0184,
+     "ci95": [
+      -0.0281,
+      -0.0086
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0508,
+     "ci95": [
+      -0.0622,
+      -0.04
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0135,
+     "ci95": [
+      -0.0242,
+      -0.0038
+     ]
+    },
+    "Late fusion": {
+     "diff": 0.0028,
+     "ci95": [
+      -0.0017,
+      0.0082
+     ]
+    }
+   },
+   "fusion_minus_late": {
+    "diff": -0.0163,
+    "ci95": [
+     -0.0251,
+     -0.0086
+    ]
+   },
+   "late_fusion_weight": 0.1,
+   "chosen": {
+    "name": "500 Hz",
+    "fold9": {
+     "xresnet1d101": 0.9288,
+     "5-s windows": 0.9258,
+     "10-s windows": 0.9165,
+     "500 Hz": 0.9334,
+     "500 Hz, paper setting": 0.9219,
+     "inception1d": 0.9267,
+     "inception1d 500 Hz": 0.9251,
+     "Transformer": 0.8833
+    },
+    "auc": 0.9396,
+    "minus_features": {
+     "diff": -0.0095,
+     "ci95": [
+      -0.0182,
+      -0.0018
+     ]
+    }
+   }
+  },
+  {
+   "task": "all",
+   "category": "form statements",
+   "n_test": 2198,
+   "n_labels": 19,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9063
+   },
+   "auc": {
+    "xresnet1d101": 0.8797,
+    "5-s windows": 0.8823,
+    "10-s windows": 0.8633,
+    "500 Hz": 0.8912,
+    "500 Hz, paper setting": 0.8822,
+    "inception1d": 0.8871,
+    "inception1d 500 Hz": 0.875,
+    "Transformer": 0.8357,
+    "Fusion": 0.8994,
+    "Late fusion": 0.9091
+   },
+   "minus_base": {
+    "5-s windows": {
+     "diff": 0.0026,
+     "ci95": [
+      -0.006,
+      0.0093
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0164,
+     "ci95": [
+      -0.0331,
+      -0.0004
+     ]
+    },
+    "500 Hz": {
+     "diff": 0.0115,
+     "ci95": [
+      -0.0009,
+      0.0232
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": 0.0025,
+     "ci95": [
+      -0.0112,
+      0.0185
+     ]
+    },
+    "inception1d": {
+     "diff": 0.0074,
+     "ci95": [
+      -0.0002,
+      0.0161
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0047,
+     "ci95": [
+      -0.0199,
+      0.007
+     ]
+    },
+    "Transformer": {
+     "diff": -0.044,
+     "ci95": [
+      -0.0524,
+      -0.0359
+     ]
+    },
+    "Fusion": {
+     "diff": 0.0197,
+     "ci95": [
+      0.0055,
+      0.0337
+     ]
+    }
+   },
+   "minus_features": {
+    "xresnet1d101": {
+     "diff": -0.0266,
+     "ci95": [
+      -0.0517,
+      0.0039
+     ]
+    },
+    "5-s windows": {
+     "diff": -0.024,
+     "ci95": [
+      -0.0517,
+      0.0081
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.043,
+     "ci95": [
+      -0.0636,
+      -0.0215
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.0151,
+     "ci95": [
+      -0.0469,
+      0.0144
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0241,
+     "ci95": [
+      -0.0507,
+      0.0022
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0193,
+     "ci95": [
+      -0.0427,
+      0.0106
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0313,
+     "ci95": [
+      -0.0597,
+      0.0042
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0707,
+     "ci95": [
+      -0.0993,
+      -0.0386
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0069,
+     "ci95": [
+      -0.0378,
+      0.0244
+     ]
+    },
+    "Late fusion": {
+     "diff": 0.0028,
+     "ci95": [
+      -0.0134,
+      0.0242
+     ]
+    }
+   },
+   "fusion_minus_late": {
+    "diff": -0.0097,
+    "ci95": [
+     -0.0286,
+     0.0075
+    ]
+   },
+   "late_fusion_weight": 0.1,
+   "chosen": {
+    "name": "500 Hz",
+    "fold9": {
+     "xresnet1d101": 0.9288,
+     "5-s windows": 0.9258,
+     "10-s windows": 0.9165,
+     "500 Hz": 0.9334,
+     "500 Hz, paper setting": 0.9219,
+     "inception1d": 0.9267,
+     "inception1d 500 Hz": 0.9251,
+     "Transformer": 0.8833
+    },
+    "auc": 0.8912,
+    "minus_features": {
+     "diff": -0.0151,
+     "ci95": [
+      -0.0469,
+      0.0144
+     ]
+    }
+   }
+  },
+  {
+   "task": "all",
+   "category": "rhythm statements",
+   "n_test": 2198,
+   "n_labels": 12,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9605
+   },
+   "auc": {
+    "xresnet1d101": 0.9568,
+    "5-s windows": 0.9574,
+    "10-s windows": 0.9516,
+    "500 Hz": 0.9538,
+    "500 Hz, paper setting": 0.9562,
+    "inception1d": 0.9436,
+    "inception1d 500 Hz": 0.9161,
+    "Transformer": 0.8862,
+    "Fusion": 0.9499,
+    "Late fusion": 0.9711
+   },
+   "minus_base": {
+    "5-s windows": {
+     "diff": 0.0006,
+     "ci95": [
+      -0.0177,
+      0.0122
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0053,
+     "ci95": [
+      -0.0153,
+      0.0035
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.003,
+     "ci95": [
+      -0.0071,
+      0.0009
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0006,
+     "ci95": [
+      -0.0082,
+      0.0057
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0132,
+     "ci95": [
+      -0.0201,
+      -0.0069
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0407,
+     "ci95": [
+      -0.0638,
+      -0.0178
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0706,
+     "ci95": [
+      -0.1066,
+      -0.0336
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0069,
+     "ci95": [
+      -0.0323,
+      0.0101
+     ]
+    }
+   },
+   "minus_features": {
+    "xresnet1d101": {
+     "diff": -0.0037,
+     "ci95": [
+      -0.0152,
+      0.0089
+     ]
+    },
+    "5-s windows": {
+     "diff": -0.0031,
+     "ci95": [
+      -0.0267,
+      0.0148
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0089,
+     "ci95": [
+      -0.0219,
+      0.0037
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.0067,
+     "ci95": [
+      -0.0178,
+      0.0055
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0043,
+     "ci95": [
+      -0.0128,
+      0.0058
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0168,
+     "ci95": [
+      -0.0299,
+      -0.0029
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0444,
+     "ci95": [
+      -0.0752,
+      -0.0147
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0742,
+     "ci95": [
+      -0.1179,
+      -0.031
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0106,
+     "ci95": [
+      -0.0341,
+      0.0082
+     ]
+    },
+    "Late fusion": {
+     "diff": 0.0106,
+     "ci95": [
+      0.0019,
+      0.02
+     ]
+    }
+   },
+   "fusion_minus_late": {
+    "diff": -0.0212,
+    "ci95": [
+     -0.0464,
+     -0.0047
+    ]
+   },
+   "late_fusion_weight": 0.1,
+   "chosen": {
+    "name": "500 Hz",
+    "fold9": {
+     "xresnet1d101": 0.9288,
+     "5-s windows": 0.9258,
+     "10-s windows": 0.9165,
+     "500 Hz": 0.9334,
+     "500 Hz, paper setting": 0.9219,
+     "inception1d": 0.9267,
+     "inception1d 500 Hz": 0.9251,
+     "Transformer": 0.8833
+    },
+    "auc": 0.9538,
+    "minus_features": {
+     "diff": -0.0067,
+     "ci95": [
+      -0.0178,
+      0.0055
+     ]
+    }
+   }
+  },
+  {
+   "task": "diagnostic",
+   "category": "all labels",
+   "n_test": 2159,
+   "n_labels": 44,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9507
+   },
+   "auc": {
+    "xresnet1d101": 0.9331,
+    "5-s windows": 0.9261,
+    "10-s windows": 0.9192,
+    "500 Hz": 0.935,
+    "500 Hz, paper setting": 0.9176,
+    "inception1d": 0.931,
+    "inception1d 500 Hz": 0.9285,
+    "Transformer": 0.9034,
+    "Fusion": 0.9273,
+    "Late fusion": 0.9539
+   },
+   "minus_base": {
+    "5-s windows": {
+     "diff": -0.007,
+     "ci95": [
+      -0.0115,
+      -0.003
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0139,
+     "ci95": [
+      -0.0187,
+      -0.0094
+     ]
+    },
+    "500 Hz": {
+     "diff": 0.0019,
+     "ci95": [
+      -0.0018,
+      0.0056
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0156,
+     "ci95": [
+      -0.0238,
+      -0.0082
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0022,
+     "ci95": [
+      -0.006,
+      0.0019
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0046,
+     "ci95": [
+      -0.0111,
+      0.0018
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0297,
+     "ci95": [
+      -0.0373,
+      -0.0225
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0059,
+     "ci95": [
+      -0.0169,
+      0.0042
+     ]
+    }
+   },
+   "minus_features": {
+    "xresnet1d101": {
+     "diff": -0.0176,
+     "ci95": [
+      -0.0274,
+      -0.0081
+     ]
+    },
+    "5-s windows": {
+     "diff": -0.0246,
+     "ci95": [
+      -0.0353,
+      -0.0152
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0315,
+     "ci95": [
+      -0.042,
+      -0.0214
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.0157,
+     "ci95": [
+      -0.0255,
+      -0.007
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0331,
+     "ci95": [
+      -0.0461,
+      -0.0207
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0197,
+     "ci95": [
+      -0.0297,
+      -0.01
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0222,
+     "ci95": [
+      -0.0339,
+      -0.0117
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0473,
+     "ci95": [
+      -0.0597,
+      -0.035
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0234,
+     "ci95": [
+      -0.037,
+      -0.0138
+     ]
+    },
+    "Late fusion": {
+     "diff": 0.0032,
+     "ci95": [
+      -0.0011,
+      0.0091
+     ]
+    }
+   },
+   "fusion_minus_late": {
+    "diff": -0.0266,
+    "ci95": [
+     -0.0382,
+     -0.0174
+    ]
+   },
+   "late_fusion_weight": 0.2,
+   "chosen": {
+    "name": "500 Hz",
+    "fold9": {
+     "xresnet1d101": 0.9328,
+     "5-s windows": 0.9282,
+     "10-s windows": 0.9131,
+     "500 Hz": 0.9409,
+     "500 Hz, paper setting": 0.9202,
+     "inception1d": 0.9351,
+     "inception1d 500 Hz": 0.9391,
+     "Transformer": 0.8967
+    },
+    "auc": 0.935,
+    "minus_features": {
+     "diff": -0.0157,
+     "ci95": [
+      -0.0255,
+      -0.007
+     ]
+    }
+   }
+  },
+  {
+   "task": "subdiagnostic",
+   "category": "all labels",
+   "n_test": 2159,
+   "n_labels": 23,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9438
+   },
+   "auc": {
+    "xresnet1d101": 0.929,
+    "5-s windows": 0.9234,
+    "10-s windows": 0.8939,
+    "500 Hz": 0.9308,
+    "500 Hz, paper setting": 0.9078,
+    "inception1d": 0.9288,
+    "inception1d 500 Hz": 0.929,
+    "Transformer": 0.9114,
+    "Fusion": 0.9256,
+    "Late fusion": 0.9452
+   },
+   "minus_base": {
+    "5-s windows": {
+     "diff": -0.0056,
+     "ci95": [
+      -0.0103,
+      -0.0009
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0351,
+     "ci95": [
+      -0.0473,
+      -0.023
+     ]
+    },
+    "500 Hz": {
+     "diff": 0.0017,
+     "ci95": [
+      -0.0025,
+      0.0057
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0212,
+     "ci95": [
+      -0.03,
+      -0.0123
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0002,
+     "ci95": [
+      -0.0047,
+      0.0046
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": 0.0,
+     "ci95": [
+      -0.0073,
+      0.0073
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0176,
+     "ci95": [
+      -0.0245,
+      -0.0109
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0034,
+     "ci95": [
+      -0.0142,
+      0.0084
+     ]
+    }
+   },
+   "minus_features": {
+    "xresnet1d101": {
+     "diff": -0.0148,
+     "ci95": [
+      -0.0262,
+      -0.0057
+     ]
+    },
+    "5-s windows": {
+     "diff": -0.0204,
+     "ci95": [
+      -0.0336,
+      -0.0094
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0499,
+     "ci95": [
+      -0.0661,
+      -0.0348
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.0131,
+     "ci95": [
+      -0.0257,
+      -0.0034
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.036,
+     "ci95": [
+      -0.052,
+      -0.0208
+     ]
+    },
+    "inception1d": {
+     "diff": -0.015,
+     "ci95": [
+      -0.0239,
+      -0.0079
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0148,
+     "ci95": [
+      -0.0264,
+      -0.0043
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0324,
+     "ci95": [
+      -0.0461,
+      -0.0218
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0182,
+     "ci95": [
+      -0.0276,
+      -0.0094
+     ]
+    },
+    "Late fusion": {
+     "diff": 0.0014,
+     "ci95": [
+      -0.0026,
+      0.0065
+     ]
+    }
+   },
+   "fusion_minus_late": {
+    "diff": -0.0196,
+    "ci95": [
+     -0.0292,
+     -0.0115
+    ]
+   },
+   "late_fusion_weight": 0.1,
+   "chosen": {
+    "name": "inception1d 500 Hz",
+    "fold9": {
+     "xresnet1d101": 0.912,
+     "5-s windows": 0.9032,
+     "10-s windows": 0.8948,
+     "500 Hz": 0.9245,
+     "500 Hz, paper setting": 0.8938,
+     "inception1d": 0.9253,
+     "inception1d 500 Hz": 0.9272,
+     "Transformer": 0.8919
+    },
+    "auc": 0.929,
+    "minus_features": {
+     "diff": -0.0148,
+     "ci95": [
+      -0.0264,
+      -0.0043
+     ]
+    }
+   }
+  },
+  {
+   "task": "superdiagnostic",
+   "category": "superdiagnostic classes",
+   "n_test": 2159,
+   "n_labels": 5,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9376
+   },
+   "auc": {
+    "xresnet1d101": 0.9306,
+    "5-s windows": 0.9247,
+    "10-s windows": 0.9038,
+    "500 Hz": 0.9307,
+    "500 Hz, paper setting": 0.9088,
+    "inception1d": 0.9203,
+    "inception1d 500 Hz": 0.9276,
+    "Transformer": 0.9186,
+    "Fusion": 0.9234,
+    "Late fusion": 0.9412
+   },
+   "minus_base": {
+    "5-s windows": {
+     "diff": -0.0059,
+     "ci95": [
+      -0.0082,
+      -0.0037
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0268,
+     "ci95": [
+      -0.0311,
+      -0.0228
+     ]
+    },
+    "500 Hz": {
+     "diff": 0.0001,
+     "ci95": [
+      -0.0027,
+      0.0026
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0218,
+     "ci95": [
+      -0.0256,
+      -0.0177
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0103,
+     "ci95": [
+      -0.0134,
+      -0.0073
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.003,
+     "ci95": [
+      -0.0058,
+      -0.0003
+     ]
+    },
+    "Transformer": {
+     "diff": -0.012,
+     "ci95": [
+      -0.0161,
+      -0.008
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0072,
+     "ci95": [
+      -0.0123,
+      -0.0024
+     ]
+    }
+   },
+   "minus_features": {
+    "xresnet1d101": {
+     "diff": -0.007,
+     "ci95": [
+      -0.0106,
+      -0.0033
+     ]
+    },
+    "5-s windows": {
+     "diff": -0.0129,
+     "ci95": [
+      -0.0169,
+      -0.0085
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0338,
+     "ci95": [
+      -0.0393,
+      -0.0288
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.0069,
+     "ci95": [
+      -0.0106,
+      -0.0033
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0288,
+     "ci95": [
+      -0.034,
+      -0.0233
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0173,
+     "ci95": [
+      -0.0215,
+      -0.0131
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.01,
+     "ci95": [
+      -0.0138,
+      -0.0065
+     ]
+    },
+    "Transformer": {
+     "diff": -0.019,
+     "ci95": [
+      -0.0232,
+      -0.0153
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0143,
+     "ci95": [
+      -0.0183,
+      -0.0104
+     ]
+    },
+    "Late fusion": {
+     "diff": 0.0036,
+     "ci95": [
+      0.0022,
+      0.005
+     ]
+    }
+   },
+   "fusion_minus_late": {
+    "diff": -0.0178,
+    "ci95": [
+     -0.0219,
+     -0.0138
+    ]
+   },
+   "late_fusion_weight": 0.3,
+   "chosen": {
+    "name": "xresnet1d101",
+    "fold9": {
+     "xresnet1d101": 0.9316,
+     "5-s windows": 0.9248,
+     "10-s windows": 0.9076,
+     "500 Hz": 0.9307,
+     "500 Hz, paper setting": 0.9099,
+     "inception1d": 0.922,
+     "inception1d 500 Hz": 0.9305,
+     "Transformer": 0.9228
+    },
+    "auc": 0.9306,
+    "minus_features": {
+     "diff": -0.007,
+     "ci95": [
+      -0.0106,
+      -0.0033
+     ]
+    }
+   }
+  },
+  {
+   "task": "form",
+   "category": "all labels",
+   "n_test": 881,
+   "n_labels": 19,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.8889
+   },
+   "auc": {
+    "xresnet1d101": 0.8977,
+    "5-s windows": 0.881,
+    "10-s windows": 0.8263,
+    "500 Hz": 0.89,
+    "500 Hz, paper setting": 0.8849,
+    "inception1d": 0.8855,
+    "inception1d 500 Hz": 0.8501,
+    "Transformer": 0.8119,
+    "Fusion": 0.8722,
+    "Late fusion": 0.9084
+   },
+   "minus_base": {
+    "5-s windows": {
+     "diff": -0.0167,
+     "ci95": [
+      -0.027,
+      -0.0039
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0714,
+     "ci95": [
+      -0.0815,
+      -0.0607
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.0077,
+     "ci95": [
+      -0.0175,
+      0.0013
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.0127,
+     "ci95": [
+      -0.027,
+      0.0027
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0122,
+     "ci95": [
+      -0.0308,
+      0.0048
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0476,
+     "ci95": [
+      -0.0661,
+      -0.0316
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0858,
+     "ci95": [
+      -0.0988,
+      -0.0736
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0255,
+     "ci95": [
+      -0.0442,
+      -0.0089
+     ]
+    }
+   },
+   "minus_features": {
+    "xresnet1d101": {
+     "diff": 0.0087,
+     "ci95": [
+      -0.0077,
+      0.0305
+     ]
+    },
+    "5-s windows": {
+     "diff": -0.008,
+     "ci95": [
+      -0.0224,
+      0.0074
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0626,
+     "ci95": [
+      -0.0779,
+      -0.0449
+     ]
+    },
+    "500 Hz": {
+     "diff": 0.0011,
+     "ci95": [
+      -0.0207,
+      0.0277
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.004,
+     "ci95": [
+      -0.0183,
+      0.0104
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0035,
+     "ci95": [
+      -0.032,
+      0.0303
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0388,
+     "ci95": [
+      -0.0678,
+      -0.0042
+     ]
+    },
+    "Transformer": {
+     "diff": -0.077,
+     "ci95": [
+      -0.0996,
+      -0.0528
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0167,
+     "ci95": [
+      -0.044,
+      0.0163
+     ]
+    },
+    "Late fusion": {
+     "diff": 0.0195,
+     "ci95": [
+      0.0093,
+      0.0336
+     ]
+    }
+   },
+   "fusion_minus_late": {
+    "diff": -0.0362,
+    "ci95": [
+     -0.0556,
+     -0.0155
+    ]
+   },
+   "late_fusion_weight": 0.1,
+   "chosen": {
+    "name": "inception1d",
+    "fold9": {
+     "xresnet1d101": 0.8664,
+     "5-s windows": 0.8599,
+     "10-s windows": 0.8456,
+     "500 Hz": 0.8586,
+     "500 Hz, paper setting": 0.8658,
+     "inception1d": 0.8738,
+     "inception1d 500 Hz": 0.8511,
+     "Transformer": 0.7855
+    },
+    "auc": 0.8855,
+    "minus_features": {
+     "diff": -0.0035,
+     "ci95": [
+      -0.032,
+      0.0303
+     ]
+    }
+   }
+  },
+  {
+   "task": "rhythm",
+   "category": "all labels",
+   "n_test": 2098,
+   "n_labels": 12,
+   "features": {
+    "set": "All three",
+    "model": "xgb",
+    "auc": 0.9648
+   },
+   "auc": {
+    "xresnet1d101": 0.9582,
+    "5-s windows": 0.965,
+    "10-s windows": 0.9566,
+    "500 Hz": 0.9602,
+    "500 Hz, paper setting": 0.9597,
+    "inception1d": 0.9547,
+    "inception1d 500 Hz": 0.9453,
+    "Transformer": 0.9004,
+    "Fusion": 0.9276,
+    "Late fusion": 0.9702
+   },
+   "minus_base": {
+    "5-s windows": {
+     "diff": 0.0069,
+     "ci95": [
+      0.0009,
+      0.0122
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0015,
+     "ci95": [
+      -0.0125,
+      0.0088
+     ]
+    },
+    "500 Hz": {
+     "diff": 0.002,
+     "ci95": [
+      -0.0048,
+      0.0102
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": 0.0016,
+     "ci95": [
+      -0.0051,
+      0.0075
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0035,
+     "ci95": [
+      -0.0105,
+      0.0081
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0129,
+     "ci95": [
+      -0.0269,
+      0.0083
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0577,
+     "ci95": [
+      -0.0836,
+      -0.0315
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0306,
+     "ci95": [
+      -0.0591,
+      -0.0066
+     ]
+    }
+   },
+   "minus_features": {
+    "xresnet1d101": {
+     "diff": -0.0066,
+     "ci95": [
+      -0.0161,
+      0.0032
+     ]
+    },
+    "5-s windows": {
+     "diff": 0.0003,
+     "ci95": [
+      -0.0099,
+      0.0099
+     ]
+    },
+    "10-s windows": {
+     "diff": -0.0081,
+     "ci95": [
+      -0.0212,
+      0.0048
+     ]
+    },
+    "500 Hz": {
+     "diff": -0.0046,
+     "ci95": [
+      -0.0129,
+      0.0042
+     ]
+    },
+    "500 Hz, paper setting": {
+     "diff": -0.005,
+     "ci95": [
+      -0.0152,
+      0.0056
+     ]
+    },
+    "inception1d": {
+     "diff": -0.0101,
+     "ci95": [
+      -0.0207,
+      0.0028
+     ]
+    },
+    "inception1d 500 Hz": {
+     "diff": -0.0195,
+     "ci95": [
+      -0.0348,
+      -0.0003
+     ]
+    },
+    "Transformer": {
+     "diff": -0.0643,
+     "ci95": [
+      -0.0896,
+      -0.0387
+     ]
+    },
+    "Fusion": {
+     "diff": -0.0371,
+     "ci95": [
+      -0.0648,
+      -0.0163
+     ]
+    },
+    "Late fusion": {
+     "diff": 0.0054,
+     "ci95": [
+      -0.0013,
+      0.0136
+     ]
+    }
+   },
+   "fusion_minus_late": {
+    "diff": -0.0426,
+    "ci95": [
+     -0.071,
+     -0.0203
+    ]
+   },
+   "late_fusion_weight": 0.2,
+   "chosen": {
+    "name": "5-s windows",
+    "fold9": {
+     "xresnet1d101": 0.9792,
+     "5-s windows": 0.9839,
+     "10-s windows": 0.9711,
+     "500 Hz": 0.9786,
+     "500 Hz, paper setting": 0.9748,
+     "inception1d": 0.9709,
+     "inception1d 500 Hz": 0.9595,
+     "Transformer": 0.9069
+    },
+    "auc": 0.965,
+    "minus_features": {
+     "diff": 0.0003,
+     "ci95": [
+      -0.0099,
+      0.0099
+     ]
+    }
+   }
+  }
+ ],
+ "outcomes": {
+  "xresnet1d101": {
+   "vs_base": null,
+   "vs_features": {
+    "features": 4,
+    "tie": 2,
+    "CNN": 0
+   }
+  },
+  "5-s windows": {
+   "vs_base": {
+    "better": 1,
+    "tie": 1,
+    "worse": 4
+   },
+   "vs_features": {
+    "features": 4,
+    "tie": 2,
+    "CNN": 0
+   }
+  },
+  "10-s windows": {
+   "vs_base": {
+    "better": 0,
+    "tie": 1,
+    "worse": 5
+   },
+   "vs_features": {
+    "features": 5,
+    "tie": 1,
+    "CNN": 0
+   }
+  },
+  "500 Hz": {
+   "vs_base": {
+    "better": 1,
+    "tie": 5,
+    "worse": 0
+   },
+   "vs_features": {
+    "features": 4,
+    "tie": 2,
+    "CNN": 0
+   }
+  },
+  "500 Hz, paper setting": {
+   "vs_base": {
+    "better": 0,
+    "tie": 2,
+    "worse": 4
+   },
+   "vs_features": {
+    "features": 4,
+    "tie": 2,
+    "CNN": 0
+   }
+  },
+  "Transformer": {
+   "vs_base": {
+    "better": 0,
+    "tie": 0,
+    "worse": 6
+   },
+   "vs_features": {
+    "features": 6,
+    "tie": 0,
+    "CNN": 0
+   }
+  },
+  "Fusion": {
+   "vs_base": {
+    "better": 0,
+    "tie": 3,
+    "worse": 3
+   },
+   "vs_features": {
+    "features": 5,
+    "tie": 1,
+    "CNN": 0
+   }
+  },
+  "Late fusion": {
+   "vs_base": null,
+   "vs_features": {
+    "features": 0,
+    "tie": 4,
+    "CNN": 2
+   }
+  },
+  "Picked on fold 9": {
+   "vs_base": null,
+   "vs_features": {
+    "features": 4,
+    "tie": 2,
+    "CNN": 0
+   }
+  }
+ },
+ "pilot": {
+  "0.0003": {
+   "all": 0.8020374494433012,
+   "superdiagnostic": 0.9180678802287037
+  },
+  "0.001": {
+   "all": 0.856290491462385,
+   "superdiagnostic": 0.9220888197202592
+  },
+  "0.003": {
+   "all": 0.8868322123072577,
+   "superdiagnostic": 0.9226551977365067
+  },
+  "0.01": {
+   "all": 0.8630194925021836,
+   "superdiagnostic": 0.9189224607795212
+  }
+ },
+ "transformer_lr": "0.003",
+ "minutes": {
+  "xresnet1d101": 6.9,
+  "5-s windows": 7.0,
+  "10-s windows": 7.1,
+  "500 Hz": 7.4,
+  "500 Hz, paper setting": 12.2,
+  "inception1d": 2.8,
+  "inception1d 500 Hz": 16.0,
+  "Transformer": 5.1,
+  "Fusion": 7.1
+ }
+}
